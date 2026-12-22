@@ -1,6 +1,6 @@
 pkgbase = castor-bin
 	pkgdesc = CLI that extracts video streams from websites and casts them to DLNA/UPnP and Chromecast devices
-	pkgver = 1.4.3
+	pkgver = 2.6.1
 	pkgrel = 1
 	url = https://github.com/stupside/castor
 	arch = x86_64
@@ -9,7 +9,7 @@ pkgbase = castor-bin
 	depends = chromium
 	provides = castor
 	conflicts = castor
-	source_x86_64 = castor_1.4.3_linux_amd64.tar.gz::https://github.com/stupside/castor/releases/download/v1.4.3/castor_1.4.3_linux_amd64.tar.gz
-	sha256sums_x86_64 = 5d4988245252caf31fae1dc6fbe5601811fbec5d5d1b060e7abca15dbde9db01
+	source_x86_64 = castor_v2.6.1_linux_amd64.tar.gz::https://github.com/stupside/castor/releases/download/v2.6.1/castor_v2.6.1_linux_amd64.tar.gz
+	sha256sums_x86_64 = 4c412325aa852ed47470f7a6316e06a255118249ebc4f5f7f70c76c31f887dd4
 
 pkgname = castor-bin
